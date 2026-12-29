@@ -28,10 +28,11 @@ jobs:
       - name: Ekstrak proyek
         run: |
           unzip HeavyEquipmentSimulatorAndroid_Project.zip -d project_src
-          cp -r project_src/app .
-          cp project_src/build.gradle .
-          cp project_src/settings.gradle .
-          cp project_src/gradle.properties .
+          cp -r project_src/HeavyEquipmentSimulatorAndroid/app .
+          cp project_src/HeavyEquipmentSimulatorAndroid/build.gradle .
+          cp project_src/HeavyEquipmentSimulatorAndroid/settings.gradle .
+          cp project_src/HeavyEquipmentSimulatorAndroid/gradle.properties .
+
 
       - name: Siapkan Gradle
         uses: gradle/actions/setup-gradle@v4
