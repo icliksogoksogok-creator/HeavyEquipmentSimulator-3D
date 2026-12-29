@@ -27,7 +27,7 @@ jobs:
 
       - name: Ekstrak proyek
         run: |
-          unzip HeavyEquipmentSimulatorAndroid_Project.zip -d project_src
+          unzip HeavyEquipmentSimulator3D_MERK_MODEL_UKURAN.zip -d project_src
           cp -r project_src/HeavyEquipmentSimulatorAndroid/app .
           cp project_src/HeavyEquipmentSimulatorAndroid/build.gradle .
           cp project_src/HeavyEquipmentSimulatorAndroid/settings.gradle .
